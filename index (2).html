@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadaqa Promotions and Advertisements | South Sudan</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Fontsource: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            red: '#D32F2F',
+                            orange: '#FF5722',
+                            dark: '#1A1A1A',
+                            light: '#F9F9F9'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #D32F2F, #FF5722);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-overlay {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8));
+        }
+        section {
+            scroll-margin-top: 100px;
+        }
+    </style>
+</head>
+<body class="bg-brand-light text-gray-800 antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm shadow-md transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center gap-2">
+                    <div class="w-10 h-10 bg-gradient-to-br from-brand-red to-brand-orange rounded-lg flex items-center justify-center text-white font-bold text-xl">S</div>
+                    <div class="leading-tight">
+                        <span class="block font-bold text-gray-900 text-lg tracking-tight">SPA</span>
+                        <span class="block text-xs text-gray-500 font-medium uppercase tracking-wider">Sadaqa Promotions</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-brand-orange font-medium transition">Home</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-brand-orange font-medium transition">About Us</a>
+                    <a href="#services" class="nav-link text-gray-700 hover:text-brand-orange font-medium transition">Services</a>
+                    <a href="#contact" class="nav-link bg-brand-red text-white px-5 py-2.5 rounded-full font-medium hover:bg-red-700 transition shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">Contact Us</a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-brand-orange focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="#home" class="nav-link block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-orange hover:bg-gray-50 rounded-md">Home</a>
+                <a href="#about" class="nav-link block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-orange hover:bg-gray-50 rounded-md">About Us</a>
+                <a href="#services" class="nav-link block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-orange hover:bg-gray-50 rounded-md">Services</a>
+                <a href="#contact" class="nav-link block px-3 py-3 text-base font-medium text-brand-red hover:bg-red-50 rounded-md">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
+        <!-- Background Image -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://image.qwenlm.ai/public_source/186eac87-2905-4080-b037-1d0dadbd3caa/1949f4651-86c9-4fb6-932e-ab5f0210d5ed.png" alt="Mobile Advertising Team" class="w-full h-full object-cover">
+            <div class="hero-overlay absolute inset-0"></div>
+        </div>
+
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto">
+            <span class="inline-block py-1 px-3 rounded-full bg-white/20 backdrop-blur-md text-white text-sm font-semibold mb-6 border border-white/30">
+                South Sudan's #1 Advertising Agency
+            </span>
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+                Bringing Your Customers <br>
+                <span class="text-brand-orange">Closer to You</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto">
+                We take your business to new heights by advertising effectively. From mobile billboards to strategic promotions, we are the best in South Sudan for getting businesses noticed.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="scroll-btn bg-brand-orange text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-orange-600 transition shadow-lg hover:shadow-orange-500/30 transform hover:-translate-y-1">
+                    Start Advertising
+                </a>
+                <a href="#services" class="scroll-btn bg-white/10 backdrop-blur-md text-white border border-white/30 px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-brand-dark transition">
+                    View Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-brand-orange/10 rounded-full z-0"></div>
+                    <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-brand-red/10 rounded-full z-0"></div>
+                    <img src="https://image.qwenlm.ai/public_source/186eac87-2905-4080-b037-1d0dadbd3caa/17d1dbf9f-b913-4bc0-a533-62862f1af2db.png" alt="Business Promotion" class="relative z-10 rounded-2xl shadow-2xl">
+                </div>
+                <div>
+                    <h2 class="text-brand-red font-bold tracking-wide uppercase text-sm mb-2">Who We Are</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Helping Businesses Grow Through Targeted Advertising</h3>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        We're an advertisement company in South Sudan dedicated to bridging the gap between businesses and their customers. We believe in effective, visible, and impactful marketing.
+                    </p>
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                        Whether you are launching a new shop, selling property, or promoting a corporate service, Sadaqa Promotions brings your message directly to the people of Juba and beyond.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center text-green-600">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-900">Effective Reach</h4>
+                                <p class="text-sm text-gray-500">Direct to consumer</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="flex-shrink-0 w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center text-blue-600">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-900">Local Experts</h4>
+                                <p class="text-sm text-gray-500">Juba & South Sudan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-brand-red font-bold tracking-wide uppercase text-sm mb-2">Our Services</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">We Promote Various Services</h3>
+                <p class="text-gray-600 text-lg">From real estate to grand openings, we have the tools to make your business visible.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1: Real Estate -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 group">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://image.qwenlm.ai/public_source/186eac87-2905-4080-b037-1d0dadbd3caa/12ba93072-866f-4f63-8ba6-1ba0b2260367.png" alt="Real Estate" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-brand-orange/10 rounded-full flex items-center justify-center text-brand-orange mb-4">
+                            <i class="fas fa-home text-xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Real Estate</h4>
+                        <p class="text-gray-600 text-sm">Selling and renting houses. Get your property seen by serious buyers instantly.</p>
+                    </div>
+                </div>
+
+                <!-- Service 2: New Openings -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 group">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://image.qwenlm.ai/public_source/186eac87-2905-4080-b037-1d0dadbd3caa/17d1dbf9f-b913-4bc0-a533-62862f1af2db.png" alt="New Openings" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mb-4">
+                            <i class="fas fa-store text-xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">New Openings</h4>
+                        <p class="text-gray-600 text-sm">Launch new shops, hospitals, and schools with maximum visibility and crowd attraction.</p>
+                    </div>
+                </div>
+
+                <!-- Service 3: Company Promotions -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 group">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://image.qwenlm.ai/public_source/186eac87-2905-4080-b037-1d0dadbd3caa/1c0f74040-7204-41b3-a140-b3269badd50d.png" alt="Company Promotions" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center text-purple-600 mb-4">
+                            <i class="fas fa-briefcase text-xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Company Promotions</h4>
+                        <p class="text-gray-600 text-sm">Corporate branding and promotional campaigns tailored to your business goals.</p>
+                    </div>
+                </div>
+
+                <!-- Service 4: Local Growth -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 group">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://image.qwenlm.ai/public_source/186eac87-2905-4080-b037-1d0dadbd3caa/1d57a5e36-169f-4e14-9c72-0993121d54e7.png" alt="Local Growth" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center text-green-600 mb-4">
+                            <i class="fas fa-city text-xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Local Growth</h4>
+                        <p class="text-gray-600 text-sm">Targeted advertising for local business growth in Juba and surrounding areas.</p>
+                    </div>
+                </div>
+
+                <!-- Service 5: Web Development -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-300 group md:col-span-2 lg:col-span-2 lg:col-start-2">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://image.qwenlm.ai/public_source/186eac87-2905-4080-b037-1d0dadbd3caa/1d0aaa175-bedc-4cad-a89f-a5c01c4ff47e.png" alt="Web Development" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-cyan-100 rounded-full flex items-center justify-center text-cyan-600 mb-4">
+                            <i class="fas fa-code text-xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Web Development</h4>
+                        <p class="text-gray-600 text-sm">Professional website design and development. Build your online presence with modern, responsive websites.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gradient-to-r from-brand-red to-brand-orange text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Ready to Grow Your Business?</h2>
+            <p class="text-xl mb-8 opacity-90">Contact Sadaqa Promotions today and let's bring your customers closer to you.</p>
+            <a href="tel:+211980368838" class="inline-block bg-white text-brand-red font-bold px-8 py-4 rounded-full shadow-lg hover:bg-gray-100 transition transform hover:-translate-y-1">
+                <i class="fas fa-phone-alt mr-2"></i> Call Us Now
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="bg-brand-dark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <!-- Brand Info -->
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 bg-gradient-to-br from-brand-red to-brand-orange rounded flex items-center justify-center text-white font-bold text-sm">S</div>
+                        <span class="font-bold text-xl tracking-tight">SPA</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Sadaqa Promotions and Advertisements.<br>
+                        Bringing your customers closer to you.
+                    </p>
+                    <div class="flex space-x-4">
+                        <!-- TikTok Link -->
+                        <a href="https://www.tiktok.com/@sadaqa.promotions?_r=1&_t=ZN-94i48uBhIYc" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center hover:bg-brand-red transition transform hover:scale-110" title="Follow us on TikTok">
+                            <i class="fab fa-tiktok text-xl"></i>
+                        </a>
+                        <!-- Facebook -->
+                        <a href="https://www.facebook.com/share/1bbXiZ2cCm/?mibextid=wwXIfr" class="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 transition transform hover:scale-110" title="Follow us on Facebook">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <!-- Instagram -->
+                        <a href="https://www.instagram.com/sadaqahpromotions?igsh=MWNjMGxlYnBzYWs1NA==" class="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center hover:bg-pink-600 transition transform hover:scale-110" title="Follow us on Instagram">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                     </div>
+                </div>
+
+                <!-- Contact Details -->
+                <div>
+                    <h3 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2 inline-block">Contact Us</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-phone-alt text-brand-orange mt-1 mr-3"></i>
+                            <div>
+                                <span class="block text-gray-400 text-sm">Call / WhatsApp</span>
+                                <a href="tel:+211980368838" class="text-white hover:text-brand-orange transition font-semibold">+211 980 368 838</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone text-brand-orange mt-1 mr-3"></i>
+                            <div>
+                                <span class="block text-gray-400 text-sm">Office Line</span>
+                                <a href="tel:+211922950049" class="text-white hover:text-brand-orange transition block">+211 922 950 049</a>
+                                <a href="tel:+211911190203" class="text-white hover:text-brand-orange transition">+211 911 190 203</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-envelope text-brand-orange mt-1 mr-3"></i>
+                            <div>
+                                <span class="block text-gray-400 text-sm">Email</span>
+                                <a href="mailto:sadaqapromotionsandadvertiseme@gmail.com" class="text-white hover:text-brand-orange transition break-all">sadaqapromotionsandadvertiseme@gmail.com</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-brand-orange mt-1 mr-3"></i>
+                            <div>
+                                <span class="block text-gray-400 text-sm">Location</span>
+                                <span class="text-white">Juba, South Sudan</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2 inline-block">Quick Links</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="nav-link text-gray-400 hover:text-white transition">Home</a></li>
+                        <li><a href="#about" class="nav-link text-gray-400 hover:text-white transition">About Us</a></li>
+                        <li><a href="#services" class="nav-link text-gray-400 hover:text-white transition">Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2023 Sadaqa Promotions and Advertisements. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+
+        // Smooth scroll for all anchor links with offset for fixed header
+        document.querySelectorAll('a[href^="#"], .scroll-btn, .nav-link').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href && href.startsWith('#')) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        const headerOffset = 100;
+                        const elementPosition = target.getBoundingClientRect().top;
+                        const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                        window.scrollTo({
+                            top: offsetPosition,
+                            behavior: 'smooth'
+                        });
+
+                        // Close mobile menu if open
+                        menu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
